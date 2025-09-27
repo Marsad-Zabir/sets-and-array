@@ -1,0 +1,36 @@
+fruit_lover={1,1,1,1,3,3,3,4,4,4,5,5,5,}
+print(fruit_lover)
+fruit_lover.add(6)
+print(fruit_lover)
+fruit_lover.remove(3)
+print(fruit_lover)
+for f in fruit_lover:
+    print(f)
+    
+insta_friends={"abdullah","Rahi","atib","Irfan"}
+fb_friends={"atib","Safi","Jenan","Raisul","Fahad"}
+#intersection friends common on both platform
+common_friends=fb_friends & insta_friends 
+print(common_friends)
+#all unique friend both platform
+all_friends=fb_friends | insta_friends
+print(all_friends)
+insta_friends={"abdullah","Rahi","atib","Irfan"}
+fb_friends={"atib","Safi","Jenan","Raisul","Fahad"}
+#intersection friends common on both platform
+common_friends=fb_friends.intersection(insta_friends) 
+print(common_friends)
+#set of mixed datatypes
+my_set = {1,0, "Hello" ,(1,2,3)}
+print(my_set)
+#set of a list
+my_set = set([1,2,3,4,5,])
+print(my_set,"\n")
+only_fb = fb_friends - insta_friends
+print(only_fb)
+#friends who are either on fb or insta but both
+unique = fb_friends ^ insta_friends
+print(unique)
+import array as arr
+array_num = arr.array("i",[1,2,3,3,3,3,4,5,6,7,])
+print("all the number 3 in the array: " + str(array_num.count(3)))
